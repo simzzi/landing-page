@@ -523,13 +523,14 @@ button {
   font-size: clamp(2rem, 4vw, 3.5rem);
   font-weight: 300;
   letter-spacing: 0.08em;
-  margin-bottom: 2rem;
+  margin-bottom: 1.8rem;
+  line-height: 1;
 }
 
 .about__text {
   font-size: 0.95rem;
   color: var(--gray-light);
-  line-height: 2;
+  line-height: 1.5;
   max-width: 480px;
   margin-bottom: 1.5rem;
 }
