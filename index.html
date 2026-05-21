@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NOFRAME — A conceptual exhibition inspired by futuristic objects and visual perception." />
+  <title>GENTLE MONSTER</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header" id="header">
+    <a href="#hero" class="header__logo" aria-label="NOFRAME home">
+      <img src="image/logo.png" alt="NOFRAME" width="160" height="48" />
+    </a>
+    <nav class="header__nav" aria-label="Main navigation">
+      <a href="#exhibition" class="header__link">Exhibition</a>
+      <a href="#collection" class="header__link">Collection</a>
+      <a href="#about" class="header__link">About</a>
+    </nav>
+    <button class="header__menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <nav aria-label="Mobile navigation">
+      <a href="#exhibition" class="mobile-nav__link">Exhibition</a>
+      <a href="#collection" class="mobile-nav__link">Collection</a>
+      <a href="#about" class="mobile-nav__link">About</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- SECTION 1: HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__media" aria-hidden="true">
+        <video
+          class="hero__video"
+          src="image/main.mp4"
+          poster="image/main.jpg"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+        ></video>
+        <div class="hero__overlay"></div>
+      </div>
+      <div class="hero__content reveal is-visible">
+        <p class="hero__label">Conceptual Exhibition 2026</p>
+        <h1 class="hero__title">NOFRAME</h1>
+        <p class="hero__copy">BEYOND THE FRAME</p>
+        <p class="hero__sub">
+          A conceptual exhibition inspired by futuristic objects and visual perception.
+        </p>
+        <a href="#exhibition" class="hero__cta">Explore Exhibition</a>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: EXHIBITION -->
+    <section class="exhibition" id="exhibition">
+      <div class="exhibition__sticky">
+        <div class="exhibition__sticky-inner reveal">
+          <h2 class="exhibition__title">EXHIBITION</h2>
+          <p class="exhibition__desc">
+            Objects suspended between perception and reality.
+            An editorial journey through chrome, glass, and shadow.
+          </p>
+        </div>
+      </div>
+      <div class="exhibition__gallery">
+        <article class="exhibition__item reveal">
+          <div class="exhibition__image-wrap">
+            <img
+              src="image/f1.jpg"
+              alt="Chrome sunglasses installation"
+              loading="lazy"
+              class="exhibition__image"
+            />
+          </div>
+          <div class="exhibition__caption">
+            <h3>Optical Frame</h3>
+            <p>Perception redefined through reflective surfaces.</p>
+          </div>
+        </article>
+        <article class="exhibition__item exhibition__item--reverse reveal">
+          <div class="exhibition__image-wrap">
+            <img
+              src="image/f2.jpg"
+              alt="Metallic abstract sculpture"
+              loading="lazy"
+              class="exhibition__image"
+            />
+          </div>
+          <div class="exhibition__caption">
+            <h3>Chrome Object</h3>
+            <p>Futuristic forms in monochrome space.</p>
+          </div>
+        </article>
+        <article class="exhibition__item reveal">
+          <div class="exhibition__image-wrap">
+            <img
+              src="image/f3.jpg"
+              alt="Fashion editorial sunglasses"
+              loading="lazy"
+              class="exhibition__image"
+            />
+          </div>
+          <div class="exhibition__caption">
+            <h3>Visual Perception</h3>
+            <p>Where fashion meets digital art installation.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 3: COLLECTION -->
+    <section class="collection" id="collection">
+      <div class="collection__header reveal">
+        <h2 class="collection__title">COLLECTION</h2>
+        <p class="collection__subtitle">Curated objects for the frameless era.</p>
+      </div>
+      <div class="collection__grid">
+        <article class="product-card reveal">
+          <div class="product-card__image-wrap">
+            <img
+              src="image/d1.jpg"
+              alt="NOFRAME Void Series sunglasses"
+              loading="lazy"
+              class="product-card__image"
+            />
+          </div>
+          <div class="product-card__info">
+            <h3 class="product-card__name">VOID SERIES</h3>
+            <p class="product-card__desc">Matte black titanium frame</p>
+            <span class="product-card__price">Limited Edition</span>
+          </div>
+        </article>
+        <article class="product-card reveal">
+          <div class="product-card__image-wrap">
+            <img
+              src="image/d2.jpg"
+              alt="NOFRAME Chrome Lens sunglasses"
+              loading="lazy"
+              class="product-card__image"
+            />
+          </div>
+          <div class="product-card__info">
+            <h3 class="product-card__name">CHROME LENS</h3>
+            <p class="product-card__desc">Mirror-coated optical glass</p>
+            <span class="product-card__price">Limited Edition</span>
+          </div>
+        </article>
+        <article class="product-card reveal">
+          <div class="product-card__image-wrap">
+            <img
+              src="image/d3.jpg"
+              alt="NOFRAME Sculptural Frame sunglasses"
+              loading="lazy"
+              class="product-card__image"
+            />
+          </div>
+          <div class="product-card__info">
+            <h3 class="product-card__name">SCULPTURAL</h3>
+            <p class="product-card__desc">Architectural silhouette design</p>
+            <span class="product-card__price">Limited Edition</span>
+          </div>
+        </article>
+        <article class="product-card reveal">
+          <div class="product-card__image-wrap">
+            <img
+              src="image/d4.jpg"
+              alt="NOFRAME Perception sunglasses"
+              loading="lazy"
+              class="product-card__image"
+            />
+          </div>
+          <div class="product-card__info">
+            <h3 class="product-card__name">PERCEPTION</h3>
+            <p class="product-card__desc">Gradient lens experimental form</p>
+            <span class="product-card__price">Limited Edition</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="about__media" aria-hidden="true">
+        <img src="image/about.jpg" alt="" class="about__bg" />
+        <div class="about__tone"></div>
+      </div>
+      <div class="about__inner reveal">
+        <h2 class="about__title">ABOUT NOFRAME</h2>
+        <p class="about__text">
+          NOFRAME is a conceptual brand exploring the boundaries between fashion,
+          object design, and digital exhibition. Born from the idea that perception
+          exists beyond physical frames — in light, reflection, and space.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 4: CTA -->
+    <section class="cta-section" id="cta">
+      <div class="cta-section__inner reveal">
+        <h2 class="cta-section__title">Experience the Exhibition</h2>
+        <p class="cta-section__desc">
+          Reserve your private viewing. Limited sessions available.
+        </p>
+        <button class="cta-section__btn" id="openModalBtn" type="button">
+          BOOK THE EXHIBITION
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <p class="footer__logo">GENTLE MONSTER</p>
+      <p class="footer__copy">&copy; 2026 GENTLE MONSTER</p>
+    </div>
+    <p class="footer__info">
+      주) 아이아이컴바인드 | 대표자명: 김한국 | 사업자번호: 119-86-38589 |
+      통신판매신고번호: 제 2014-서울마포-1050호 | <br>
+      이메일 문의: service.kr@gentlemonster.com</a> |
+      개인정보보호책임자: 정태호 | 주소: 서울특별시 성동구 뚝섬로 433 | 대표번호: 1600-2126</a>
+    </p>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal" id="modal" role="dialog" aria-labelledby="modalTitle" aria-modal="true" hidden>
+    <div class="modal__backdrop" id="modalBackdrop"></div>
+    <div class="modal__panel">
+      <button class="modal__close" id="closeModalBtn" type="button" aria-label="Close form">&times;</button>
+      <h2 class="modal__title" id="modalTitle">Book the Exhibition</h2>
+      <p class="modal__subtitle">Reserve your private viewing session.</p>
+      <form class="modal__form" id="bookingForm" novalidate>
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required autocomplete="name" />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autocomplete="email" />
+        </div>
+        <div class="form-group">
+          <label for="date">Preferred Date</label>
+          <input type="date" id="date" name="date" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Message <span class="optional">(optional)</span></label>
+          <textarea id="message" name="message" rows="3"></textarea>
+        </div>
+        <button type="submit" class="modal__submit" id="submitBtn">Submit Reservation</button>
+        <p class="form-error" id="formError" role="alert" hidden></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Success toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <p class="toast__title">Reservation Confirmed</p>
+    <p class="toast__msg">We will contact you shortly regarding your exhibition visit.</p>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
